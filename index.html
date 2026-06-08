@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoAgro | Agricultura Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🌱 EcoAgro</div>
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="#praticas">Práticas</a>
+            <a href="#calculadora">Impacto</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>O Futuro da Agricultura é Sustentável</h1>
+            <p>Cultivando a terra de forma consciente para alimentar o mundo sem esgotar o amanhã.</p>
+            <a href="#praticas" class="btn">Conhecer Práticas</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="container">
+        <h2>O que é Agricultura Sustentável?</h2>
+        <p>É um modelo de produção que garante a segurança alimentar das gerações presentes e futuras, minimizando os impactos ambientais, preservando a biodiversidade e garantindo a viabilidade econômica e social dos agricultores.</p>
+    </section>
+
+    <section id="praticas" class="container bg-light">
+        <h2>Pilares e Práticas</h2>
+        <div class="cards-grid">
+            <div class="card">
+                <h3>Rotação de Culturas</h3>
+                <p>Alternar as espécies plantadas na mesma área ajuda a manter os nutrientes do solo e reduz pragas naturalmente.</p>
+            </div>
+            <div class="card">
+                <h3>Captação de Água</h3>
+                <p>Sistemas de irrigação gota a gota e reutilização da água da chuva evitam o desperdício desse recurso vital.</p>
+            </div>
+            <div class="card">
+                <h3>Energia Renovável</h3>
+                <p>O uso de painéis solares e biomassa em fazendas reduz a pegada de carbono da produção agrícola.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="calculadora" class="container">
+        <h2>Simulador de Economia de Água</h2>
+        <p>Descubra quantos litros de água podem ser salvos por dia em uma pequena horta usando a irrigação por gotejamento em vez da mangueira comum.</p>
+        
+        <div class="calculadora-box">
+            <label for="area">Tamanho da área cultivada (em m²):</label>
+            <input type="number" id="area" placeholder="Ex: 50" min="1">
+            <button id="btn-calcular">Calcular Economia</button>
+            <div id="resultado" class="hidden"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 EcoAgro. Desenvolvido em prol do Meio Ambiente.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
